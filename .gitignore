@@ -1,0 +1,20 @@
+# 编译产物
+/target/
+# 子 crate 的 target 目录
+**/target/
+
+**/*.rlib
+**/*.rmeta
+**/*.rmeta.*
+**/*.so
+**/*.dylib
+**/*.dll
+**/*.a
+# Windows 可执行文件
+**/*.exe
+# 依赖描述文件
+**/*.d
+.vscode/
+*.code-workspace
+# IntelliJ / CLion / RustRover
+.idea/
