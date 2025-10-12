@@ -2,6 +2,7 @@
 /target/
 # 子 crate 的 target 目录
 **/target/
+*.koopa
 
 **/*.rlib
 **/*.rmeta
